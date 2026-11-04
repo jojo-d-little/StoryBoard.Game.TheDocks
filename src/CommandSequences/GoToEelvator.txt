@@ -1,0 +1,5 @@
+open west door	| 250
+go west		| 250
+go north	| 250
+go north	| 250
+go north	| 250
