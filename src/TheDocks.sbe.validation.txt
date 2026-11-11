@@ -1,10 +1,10 @@
-Validation report generated: 2026-11-04 16:33:07
+Validation report generated: 2026-11-10 20:36:47
 Project: TheDocks
 ExecutionKind: WholeProject
 RootScopePath: Global
 IncludeDescendants: True
-CandidateNodeCount: 123
-ExecutedRules: 85
+CandidateNodeCount: 299
+ExecutedRules: 86
 SkippedRules: 0
 StoppedEarly: False
 RemainingIssueCountAtStop: 0
@@ -14,9 +14,6 @@ RemainingRuleCountAtStop: 0
 SkippedRuleId	SkipReason	SkipDetail
 
 RuleId	Severity	Path	Description	Hint
-SEQ-001	Error	Global / Earth / England / Birmingham / 3rdOpeningHotelRoom / Sequence[8456f27f262a40d19f89cb4127239b44] 'Lightning'	Sequence flow has 2 root steps.	Connect every flow path so it has exactly one entry step.
-SEQ-001	Error	Global / Earth / England / Birmingham / 3rdOpeningHotelRoom / Sequence[8456f27f262a40d19f89cb4127239b44] 'Lightning' / Step 8a143174235a44f496450482196a3c25	Step 2 Sound 94d4a463-7225-49a9-917a-8f5b39f5409e (ID 8a143174-235a-44f4-9645-0482196a3c25, branch 'Main branch', 2,500 ms) is unreachable from the flow root.	Connect it to the reachable flow or remove it.
-SEQ-001	Error	Global / Earth / England / Birmingham / 3rdOpeningHotelRoom / Sequence[8456f27f262a40d19f89cb4127239b44] 'Lightning' / Step 621a8fedea2a4241b0c4e9ddc57faeb2	Step 1 Action 8e06891d-f93b-4e72-8e28-3738abdb64dd (ID 621a8fed-ea2a-4241-b0c4-e9ddc57faeb2, branch 'Main branch', 0 ms) is unreachable from the flow root.	Connect it to the reachable flow or remove it.
 TRV-001	Warning	Global / Earth / England / Birmingham / TraversalConnection/34cff4c82221480bb2115d88d31506ae / LegAtoB	traversal leg requires open state, but isPassable is not shared with an object isOpen variable.	
 TRV-001	Warning	Global / Earth / England / Birmingham / TraversalConnection/34cff4c82221480bb2115d88d31506ae / LegBtoA	traversal leg requires open state, but isPassable is not shared with an object isOpen variable.	
 TRV-005	Warning	Global / Earth / England / Birmingham / 3rdHallwayMid / VicHotel_Base_Door_Longwall	openable door convention: door isOpen is not linked to anything via shared variable.	Link this door's isOpen to a shared variable used by traversal isPassable.
