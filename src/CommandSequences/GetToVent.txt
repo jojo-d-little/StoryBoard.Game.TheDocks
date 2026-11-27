@@ -1,0 +1,20 @@
+open west door	| complete
+go west		| complete
+pickup yellow suitcase | complete
+go north	| complete
+go north	| complete
+drop yellow suitcase | complete
+push yellow suitcase east 5 | 2500
+go north	| complete
+push trunk front hall | complete
+push trunk south 35 | complete
+push trunk west 5 | complete
+go north	| complete
+pickup green suitcase | complete
+go front hall	| complete
+drop green suitcase | complete
+stack yellow suitcase on trunk | complete
+push yellow suitcase south 10 | 2500
+stack green suitcase on yellow suitcase | complete
+
+

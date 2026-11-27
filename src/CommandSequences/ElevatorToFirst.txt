@@ -1,0 +1,7 @@
+summon elevator	| 5000
+pointclicked (1379,746) | 250
+submitwaypoints (300,550) (300,300) | 7000
+close elevator | 2000
+take elevator down | 15000
+take elevator down | 15000
+

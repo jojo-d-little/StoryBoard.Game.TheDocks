@@ -1,10 +1,10 @@
-Validation report generated: 2026-11-11 19:24:18
+Validation report generated: 2026-11-27 12:44:04
 Project: TheDocks
 ExecutionKind: WholeProject
 RootScopePath: Global
 IncludeDescendants: True
-CandidateNodeCount: 299
-ExecutedRules: 86
+CandidateNodeCount: 333
+ExecutedRules: 91
 SkippedRules: 0
 StoppedEarly: False
 RemainingIssueCountAtStop: 0
@@ -19,3 +19,5 @@ TRV-001	Warning	Global / Earth / England / Birmingham / TraversalConnection/34cf
 TRV-005	Warning	Global / Earth / England / Birmingham / 3rdHallwayMid / VicHotel_Base_Door_Longwall	openable door convention: door isOpen is not linked to anything via shared variable.	Link this door's isOpen to a shared variable used by traversal isPassable.
 TRV-005	Warning	Global / Earth / England / Birmingham / 3rdHallwayNorth / VicHotel_Base_Door_Longwall	openable door convention: door isOpen is not linked to anything via shared variable.	Link this door's isOpen to a shared variable used by traversal isPassable.
 TRV-005	Warning	Global / Earth / England / Birmingham / 3rdBackHallwayNorth / VicHotel_Base_Door_Longwall	openable door convention: door isOpen is not linked to anything via shared variable.	Link this door's isOpen to a shared variable used by traversal isPassable.
+TRV-005	Warning	Global / Earth / England / Birmingham / 1stLobby / FrontDoor	openable door convention: door isOpen is not linked to anything via shared variable.	Link this door's isOpen to a shared variable used by traversal isPassable.
+OBJ-005	Warning	Global / Earth / England / Birmingham / Lamp	object 'Lamp' uses room preview placement fields outside a room object hierarchy.	Reset PositionX/PositionY to 0, or move this object into a room hierarchy.

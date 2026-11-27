@@ -1,5 +1,5 @@
-open west door	| 1050
-go west		| 1050
-go north	| 1050
-go north	| 1050
-go north	| 1050
+open west door	| complete
+go west		| complete
+go north	| complete
+go north	| complete
+go north	| complete
